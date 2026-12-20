@@ -1,6 +1,6 @@
 # k-sim-broadphase
 
-K1503 · 空间粗筛 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1503 · 空间粗筛 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 一维扫掠剪枝(SAP)空间粗筛候选碰撞对生成器，校验所有区间 min<=max 并统计精确重叠对数。
 
@@ -11,7 +11,7 @@ K1503 · 空间粗筛 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import sim_broadphase;`：
 
 ```sh
-k add kense-labs/k-sim-broadphase --version "^0.1.0"
+k add kense-labs/k-sim-broadphase --version "^0.1.1"
 k lock
 k audit
 ```
