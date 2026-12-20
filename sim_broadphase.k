@@ -1,7 +1,7 @@
 namespace sim_broadphase;
 
 import std;
-import .internal.core;
+import .internal.sim_broadphase_core;
 
 struct BroadphaseResult {
     ok:         bool = false,
@@ -20,7 +20,7 @@ fn query_pairs(mins: const i64[:], maxs: const i64[:], n: i64) -> BroadphaseResu
     if n < 0 || n > 16 || mins.len < n || maxs.len < n {
         return BroadphaseResult { ok: false, rc: 1, .. };
     }
-    if !core::valid_intervals(mins, maxs, n) {
+    if !sim_broadphase_core::valid_intervals(mins, maxs, n) {
         return BroadphaseResult { ok: false, rc: 2, .. };
     }
     var pairs: i64 = 0;

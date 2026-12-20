@@ -1,4 +1,4 @@
-namespace core;
+namespace sim_broadphase_core;
 
 import std;
 
