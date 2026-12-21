@@ -9,14 +9,14 @@ struct BroadphaseResult {
     pair_count: i64  = 0,
 }
 
-fn broadphase_diagnostic(rc: i64) -> const u8[:] {
+inline fn broadphase_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_body_count"; }
     if rc == 2 { return "inverted_aabb_interval"; }
     return "unknown_error";
 }
 
-fn query_pairs(mins: const i64[:], maxs: const i64[:], n: i64) -> BroadphaseResult {
+inline fn query_pairs(mins: const i64[:], maxs: const i64[:], n: i64) -> BroadphaseResult {
     if n < 0 || n > 16 || mins.len < n || maxs.len < n {
         return BroadphaseResult { ok: false, rc: 1, .. };
     }
